@@ -1,0 +1,14 @@
+/Users/nazar/DUIKT/MPZ/lab2_Bilous/lab2_Bilous/bin/Debug/net9.0/lab2_Bilous
+/Users/nazar/DUIKT/MPZ/lab2_Bilous/lab2_Bilous/bin/Debug/net9.0/lab2_Bilous.deps.json
+/Users/nazar/DUIKT/MPZ/lab2_Bilous/lab2_Bilous/bin/Debug/net9.0/lab2_Bilous.runtimeconfig.json
+/Users/nazar/DUIKT/MPZ/lab2_Bilous/lab2_Bilous/bin/Debug/net9.0/lab2_Bilous.dll
+/Users/nazar/DUIKT/MPZ/lab2_Bilous/lab2_Bilous/bin/Debug/net9.0/lab2_Bilous.pdb
+/Users/nazar/DUIKT/MPZ/lab2_Bilous/lab2_Bilous/obj/Debug/net9.0/lab2_Bilous.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nazar/DUIKT/MPZ/lab2_Bilous/lab2_Bilous/obj/Debug/net9.0/lab2_Bilous.AssemblyInfoInputs.cache
+/Users/nazar/DUIKT/MPZ/lab2_Bilous/lab2_Bilous/obj/Debug/net9.0/lab2_Bilous.AssemblyInfo.cs
+/Users/nazar/DUIKT/MPZ/lab2_Bilous/lab2_Bilous/obj/Debug/net9.0/lab2_Bilous.csproj.CoreCompileInputs.cache
+/Users/nazar/DUIKT/MPZ/lab2_Bilous/lab2_Bilous/obj/Debug/net9.0/lab2_Bilous.dll
+/Users/nazar/DUIKT/MPZ/lab2_Bilous/lab2_Bilous/obj/Debug/net9.0/refint/lab2_Bilous.dll
+/Users/nazar/DUIKT/MPZ/lab2_Bilous/lab2_Bilous/obj/Debug/net9.0/lab2_Bilous.pdb
+/Users/nazar/DUIKT/MPZ/lab2_Bilous/lab2_Bilous/obj/Debug/net9.0/lab2_Bilous.genruntimeconfig.cache
+/Users/nazar/DUIKT/MPZ/lab2_Bilous/lab2_Bilous/obj/Debug/net9.0/ref/lab2_Bilous.dll
